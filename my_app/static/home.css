@@ -171,6 +171,7 @@ h2 {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
+  margin-top: 50px;
 }
 
 .register-btn, .login-btn {
@@ -185,7 +186,54 @@ h2 {
 .register-btn:hover, .login-btn:hover {
   background: #218838;
 }
-.filters{
-  display: flex;
-  margin-top: 50px;
+
+@media (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+
+  .top-bar {
+    flex-direction: column;
+    padding: 12px;
+    text-align: center;
+  }
+
+  .top-bar h2 {
+    font-size: 20px;
+    margin-bottom: 8px;
+  }
+
+  .grid {
+    justify-content: center;
+  }
+
+  .item {
+    width: 100%;
+    max-width: 340px;
+  }
+
+  .filters {
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 60px;
+  }
+
+  .btn, .add-btn, .logout-btn, .register-btn, .login-btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .top-bar h2 {
+    font-size: 18px;
+  }
+
+  .item img {
+    height: 150px;
+  }
+
+  .item h4 {
+    font-size: 16px;
+  }
 }

@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="ar">
 <head>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1266323598005501"
+     crossorigin="anonymous"></script>
     <meta charset="UTF-8">
     <title>{{ item.name }}</title>
     <style>
@@ -27,13 +29,13 @@
     <p><strong>رقم التواصل:</strong> {{ item.phone }}</p>
     <p><strong>البائع:</strong> {{ item.seller.username }}</p>
     {% if request.user == item.seller %}
-<a href="{% url 'edit_item' item.id %}" 
+<a href="{% url 'edit_item' item.id %}"
    style="background-color: orange; color: white; padding: 8px 12px; border-radius: 5px; text-decoration: none;">
    ✏️ تعديل
 </a>
 {% endif %}
 
-    
+
     <a href="{% url 'home' %}">⬅️ العودة للسوق</a>
 </body>
 </html>
